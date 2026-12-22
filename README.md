@@ -1,5 +1,6 @@
 # zigggoggg
-zigggoggg (pronounced as Zig Ogg) is an Ogg format Serializer &amp; De-serializer
+
+zigggoggg (pronounced as Zig Ogg) is an Ogg format Serializer & De-serializer
 
 It implements the Ogg encapsulation format defined in [RFC 3533](https://datatracker.ietf.org/doc/html/rfc3533).
 

@@ -55,8 +55,6 @@
             inherit nativeBuildInputs;
 
             postConfigure = ''
-              ln -s ${pkgs.callPackage ./.deps.nix { }} zig-pkg
-
               # Remove NIX_CFLAGS_COMPILE because zig cannot understand it
               unset NIX_CFLAGS_COMPILE
             '';
